@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+alembic
+psycopg2-binary
+beautifulsoup4
+requests
+pydantic
+python-dotenv
+langchain-core
+langchain-community
+langchain-google-genai
+python-multipart
+jinja2
